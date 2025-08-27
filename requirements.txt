@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+typer
+rich
+pydantic
+pydantic-settings
+python-dotenv
+numpy
+faiss-cpu
+sentence-transformers
+httpx
+PyYAML
+tqdm
+pytest
+pytest-cov
+ruff
+mypy
