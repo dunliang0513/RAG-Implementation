@@ -1,0 +1,2 @@
+This repository demonstrates a minimal Retrieval-Augmented Generation (RAG) stack.
+It loads local text files, chunks them, embeds with sentence-transformers, stores vectors in FAISS, and queries via a FastAPI API or CLI.
